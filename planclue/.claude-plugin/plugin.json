@@ -1,7 +1,7 @@
 {
   "name": "planclue",
   "displayName": "PlanClue",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Before Claude writes code, see what your request leaves open and what Claude would build by default. Correct it in one reply and get a plan.md to build from.",
   "author": {
     "name": "PlanClue",
