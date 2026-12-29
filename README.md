@@ -2,7 +2,7 @@
 
 You ask for a feature in one sentence. Claude fills in everything you didn't say, and you find out when the code is already there.
 
-This plugin turns that around. Claude first lists what your request leaves open and what it would build by default. You answer once, with "ok" or with the points you want to change. Then it writes a `plan.md` that you can review, commit and build from.
+This plugin turns that around. Claude first lists what your request leaves open and what it would build by default. You answer once, with "ok" or with the points you want to change. Then it writes a `plan.md`, a spec or a PRD that you can review, commit and build from.
 
 ## Install
 
