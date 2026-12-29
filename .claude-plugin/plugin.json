@@ -1,0 +1,14 @@
+{
+  "name": "planclue",
+  "displayName": "PlanClue",
+  "version": "1.0.0",
+  "description": "Before Claude writes code, see what your request leaves open and what Claude would build by default. Correct it in one reply and get a plan.md to build from.",
+  "author": {
+    "name": "PlanClue",
+    "email": "support@planclue.com",
+    "url": "https://planclue.com"
+  },
+  "homepage": "https://planclue.com",
+  "license": "MIT",
+  "keywords": ["plan", "plan.md", "spec", "prd", "requirements"]
+}

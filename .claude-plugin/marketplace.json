@@ -1,0 +1,15 @@
+{
+  "name": "planclue",
+  "description": "Plan before Claude writes code, by PlanClue.",
+  "owner": {
+    "name": "PlanClue",
+    "email": "support@planclue.com"
+  },
+  "plugins": [
+    {
+      "name": "planclue",
+      "source": "./",
+      "description": "Before Claude writes code, see what your request leaves open and what Claude would build by default. Correct it in one reply and get a plan.md to build from."
+    }
+  ]
+}
