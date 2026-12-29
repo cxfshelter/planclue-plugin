@@ -1,7 +1,7 @@
 {
   "name": "planclue",
   "displayName": "PlanClue",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Before Claude writes code, see what your request leaves open and what Claude would build by default. Correct it in one reply and get a plan.md to build from.",
   "author": {
     "name": "PlanClue",
@@ -9,6 +9,11 @@
     "url": "https://planclue.com"
   },
   "homepage": "https://planclue.com",
+  "repository": "https://github.com/cxfshelter/planclue-plugin",
+  "documentationUrl": "https://github.com/cxfshelter/planclue-plugin#readme",
+  "supportUrl": "https://planclue.com/en-US/contact",
+  "privacyPolicyUrl": "https://planclue.com/en-US/privacy",
+  "termsOfServiceUrl": "https://planclue.com/en-US/terms",
   "license": "MIT",
   "keywords": ["plan", "plan.md", "spec", "prd", "requirements"]
 }
