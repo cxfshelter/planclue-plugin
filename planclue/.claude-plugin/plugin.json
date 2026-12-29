@@ -1,8 +1,8 @@
 {
   "name": "planclue",
   "displayName": "PlanClue",
-  "version": "1.1.1",
-  "description": "Planning before code: see which requirements your request leaves open and what Claude would build by default, correct it in one reply, and get a plan.md, spec or PRD to build from.",
+  "version": "1.1.2",
+  "description": "Planning before code: see which requirements your request leaves open and what Claude would build by default, correct it in one reply, and get a written plan to build from. For any time you'd ask for a plan, a spec or a PRD.",
   "author": {
     "name": "PlanClue",
     "email": "support@planclue.com",

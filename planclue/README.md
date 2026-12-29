@@ -2,7 +2,7 @@
 
 You ask for a feature in one sentence. Claude fills in everything you didn't say, and you find out when the code is already there.
 
-This plugin turns that around. Claude first lists what your request leaves open and what it would build by default. You answer once, with "ok" or with the points you want to change. Then it writes a `plan.md`, a spec or a PRD that you can review, commit and build from.
+This plugin turns that around. Claude first lists what your request leaves open and what it would build by default. You answer once, with "ok" or with the points you want to change. Then it writes a `plan.md` that you can review, commit and build from.
 
 ## Use it
 
@@ -11,7 +11,6 @@ Type the command and what you want to build. You don't need an account.
 - `/planclue:plan Add a CSV import for contacts`
 - `/planclue:plan A board where our customers post feature requests and vote on them`
 - `/planclue:plan Daily login rewards for our mobile game`
-- `/planclue:plan Write a PRD for an app that tracks which clients still owe us documents`
 
 You can also just ask, for example "Plan the CSV import before you build it".
 
@@ -37,7 +36,7 @@ Plan mode works well, and you can use this plugin's plan with it. But on Decembe
 ## What it does and doesn't do
 
 - It reads your project to avoid asking what your code already answers.
-- It creates one Markdown file: a plan in `plans/`, or `PRD.md` or `spec.md` if you ask for one of those. It changes no other file, and it starts building only when you ask.
+- It creates one Markdown file, by default in `plans/`. It changes no other file, and it starts building only when you ask.
 - It asks once, sometimes twice, with at most seven points.
 - It is one skill, written in plain text in [`skills/plan/SKILL.md`](skills/plan/SKILL.md). It has no scripts, hooks or connectors.
 - The plugin itself sends nothing to PlanClue or anyone else. Your conversation goes to Claude as usual.
